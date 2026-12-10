@@ -18,10 +18,10 @@ jobs:
   deploy:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout launch-preparation
+      - name: Checkout main
         uses: actions/checkout@v4
         with:
-          ref: launch-preparation
+          ref: main
 
       - name: Set up Node.js
         uses: actions/setup-node@v4
